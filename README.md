@@ -1,10 +1,10 @@
 # MacPulse
 
-在菜单栏查看 Mac 温度和 CPU 空闲比例。点开面板可以查看 GPU、内存、硬盘、风扇转速、平均负载和近七天用电记录。笔记本还会显示电池循环次数和估计容量。设备未提供的数据会显示为不可用。
+启动后常驻菜单栏，显示心电图标和温度。单击展开，再点收起，右键可复制下载链接或退出。收起后持续监测。点开面板可以查看 GPU、内存、硬盘、风扇转速、平均负载和近七天用电记录。笔记本还会显示电池循环次数和估计容量。设备未提供的数据会显示为不可用。
 
 ## 下载
 
-[最新版下载页](https://github.com/eric1144050245/MacPulse/releases/latest) · [下载 MacPulse 1.2 通用版 ZIP](https://github.com/eric1144050245/MacPulse/releases/download/v1.2/MacPulse-1.2-universal.zip)
+[最新版下载页](https://github.com/eric1144050245/MacPulse/releases/latest) · [下载 MacPulse 1.3 通用版 ZIP](https://github.com/eric1144050245/MacPulse/releases/download/v1.3/MacPulse-1.3-universal.zip)
 
 适用于 macOS 14 及以上。解压 ZIP，将 MacPulse.app 放入应用程序文件夹。主程序包含 Apple 芯片和 Intel 两种架构，已在一台 M1 Max MacBook Pro 上运行。不同机型提供的传感器有差异，Intel 和其他机型尚未逐一实测。无风扇机型可使用可用的监控功能。
 
@@ -15,7 +15,7 @@
 - 电池容量按估计满充容量与设计容量的比值计算，可能与系统设置的健康度不同。
 - 用电量按本地采样功率积分，仅覆盖运行期间可采样的时段。耗电历史保存在用户的应用支持目录。
 - 应用读取本机传感器和当前用户的进程负载，再在本机显示。分享按钮分享 GitHub 下载链接。应用不会上传监测记录。
-- 硬盘一栏默认使用本机可用的温度信息。若本机另装了兼容的「硬盘健康」应用，可显示它提供的内外接盘温度摘要。该独立应用未包含在 ZIP 中。
+- 硬盘一栏默认使用本机可用的温度信息。若本机另装了兼容的「硬盘健康」应用，可显示它提供的内外接盘温度摘要。[另行下载硬盘健康](https://github.com/eric1144050245/DiskHealth/releases/latest)。
 
 ## 可选风扇控制
 
